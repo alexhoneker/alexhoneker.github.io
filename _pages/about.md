@@ -8,11 +8,11 @@ profile:
   align: right
   image: prof_pic.jpg # AlexHoneker_Apr25_circle.jpg 
   image_circular: true # crops the image to make it circular
-  more_info: >
-    <p>232 Brackett Hall</p>
-    <p>Dept. of Political Science</p>
-    <p>Clemson University</p>
-    <p>Clemson, SC 29634 </p>
+#  more_info: >
+#    <p>232 Brackett Hall</p>
+#    <p>Dept. of Political Science</p>
+#    <p>Clemson University</p>
+#    <p>Clemson, SC 29634 </p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -31,7 +31,7 @@ latest_posts:
 
 #### Welcome! 
 
-I am a Lecturer in the Department of Political Science at <a href='https://www.clemson.edu/cbshs/departments/political-science/'>Clemson University</a>. Previously, I was an Instructional Assistant Professor of Political Science at <a href='https://www.qatar.tamu.edu/academics/arts-and-sciences/'>Texas A&M University at Qatar</a>. I received my PhD in Political Science from the <a href='https://www.polisci.pitt.edu/'>University of Pittsburgh</a>. I hold a B.A. in Political Science from the <a href='https://olemiss.edu/'>University of Mississippi</a> and an M.A. in Public Policy from <a href='https://www.utdt.edu/'>Universidad Torcuato Di Tella</a>.
+Beginning in January 2027, I will be a Postdoctoral Researcher at the Chair of European and International Politics in the Institute of Political Science at Leibniz Universität Hannover. Previously, I was a Lecturer in the Department of Political Science at <a href='https://www.clemson.edu/cbshs/departments/political-science/'>Clemson University</a> and an Instructional Assistant Professor of Political Science at <a href='https://www.qatar.tamu.edu/academics/arts-and-sciences/'>Texas A&M University at Qatar</a>. I received my PhD in Political Science from the <a href='https://www.polisci.pitt.edu/'>University of Pittsburgh</a>. I hold a B.A. in Political Science from the <a href='https://olemiss.edu/'>University of Mississippi</a> and an M.A. in Public Policy from <a href='https://www.utdt.edu/'>Universidad Torcuato Di Tella</a>.
 
 My research and teaching interests lie at the intersection of `comparative political behavior`, `international political economy`, and `party politics`. I study individual attitudes and party competition on globalization-related issues, with a special focus on international trade and economic globalization, and the role populist parties play in the globalization backlash. I explore these topics with a regional focus on Europe and the United States, and employing survey experiments, observational data, and quantitative text analysis.
 
