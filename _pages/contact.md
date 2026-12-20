@@ -9,10 +9,12 @@ social: true
 ---
 
 
-# 232 Brackett Hall  
-# Department of Political Science   
-# Clemson University   
-# Clemson, SC 29634  
+<!--
+232 Brackett Hall  
+Department of Political Science   
+Clemson University   
+Clemson, SC 29634  
+-->  
 
 <a href="mailto:a.honeker@pitt.edu"
    style="display: inline-block; background-color: #00369f; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px;"
